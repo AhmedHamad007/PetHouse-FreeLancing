@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet House - بيت الحيوانات الأليفة</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Pet House</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">من نحن</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#location" class="nav-link">موقعنا</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" class="nav-link">آراء العملاء</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">تواصل معنا</a>
+                </li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero">
+        <div class="slider">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1587764379873-97837921fd44?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Pet Cages">
+                <div class="slide-content">
+                    <h1>أقفاص الحيوانات الأليفة</h1>
+                    <p>أفضل الأقفاص المريحة والآمنة لحيواناتك الأليفة</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1601758228041-3b96d0c6b0e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Pet Food">
+                <div class="slide-content">
+                    <h1>طعام الحيوانات الأليفة</h1>
+                    <p>أجود أنواع الطعام المغذي والصحي</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Pet Accessories">
+                <div class="slide-content">
+                    <h1>مستلزمات الحيوانات الأليفة</h1>
+                    <p>كل ما تحتاجه لرعاية حيواناتك الأليفة</p>
+                </div>
+            </div>
+            <button class="slider-btn prev">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <button class="slider-btn next">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>من نحن</h2>
+                <p>تعرف على Pet House</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>خدمة 24 ساعة</h3>
+                    <p>نحن في Pet House نقدم خدماتنا لسكان منطقة العباسية والمناطق المحيطة بها على مدار 24 ساعة يومياً، ولا نغلق أبوابنا إلا في أيام العطلات الرسمية.</p>
+                    <p>نفخر بتقديم أفضل المنتجات والخدمات لحيواناتك الأليفة، مع ضمان الجودة والرعاية المثلى.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>مفتوح 24 ساعة</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>موقع متميز</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>رعاية محترفة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pet House Store">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header">
+                <h2>موقعنا</h2>
+                <p>زورنا في العباسية</p>
+            </div>
+            <div class="location-content">
+                <div class="address-info">
+                    <h3>العنوان</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> مبنى 7، شارع خير الله، متفرع من شارع زهني، العباسية</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>01550111611</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>مفتوح 24 ساعة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.5!2d31.2755!3d30.0444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAyJzM5LjgiTiAzMcKwMTYnMzEuOSJF!5e0!3m2!1sen!2seg!4v1234567890"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>آراء العملاء</h2>
+                <p>ماذا يقول عنا عملاؤنا</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="pet-image">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Cat">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"أنا قطتي ميمي، وأحب الذهاب إلى Pet House! الطعام لذيذ والألعاب ممتعة. شكراً لكم على رعايتكم!"</p>
+                        <div class="pet-name">- ميمي</div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="pet-image">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Dog">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"أنا الكلب ريكس، وأفضل مكان للعب والطعام هو Pet House. الموظفون ودودون جداً!"</p>
+                        <div class="pet-name">- ريكس</div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="pet-image">
+                        <img src="https://images.unsplash.com/photo-1529429617124-95aa109c3a19?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Bird">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"أنا الطائر زيزو، وأحب القفص الجديد من Pet House! إنه مريح وجميل جداً."</p>
+                        <div class="pet-name">- زيزو</div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="pet-image">
+                        <img src="https://images.unsplash.com/photo-1583511655826-05700d52efe8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Rabbit">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"أنا الأرنب بوني، وأحب الطعام الطازج من Pet House. إنه لذيذ ومغذي!"</p>
+                        <div class="pet-name">- بوني</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>تواصل معنا</h2>
+                <p>نحن هنا لمساعدتك</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info-card">
+                    <h3>معلومات التواصل</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>01550111611</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>مبنى 7، شارع خير الله، العباسية</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>مفتوح 24 ساعة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="whatsapp-section">
+                    <h3>تواصل معنا عبر واتساب</h3>
+                    <p>اضغط على الأيقونة أدناه للتواصل معنا مباشرة</p>
+                    <a href="https://wa.me/201550111611" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>تواصل معنا الآن</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pet House</h3>
+                    <p>بيت الحيوانات الأليفة - خدمة 24 ساعة</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#location">موقعنا</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <p><i class="fas fa-phone"></i> 01550111611</p>
+                    <p><i class="fas fa-map-marker-alt"></i> العباسية، القاهرة</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pet House. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
